@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "version": "v0.4.0",
+  "version_code": 400,
+  "published_at": "2026-11-30T19:19:05Z",
+  "notes": "release: v0.4.0 — mises à jour intégrées signées\n\nFaçonné par Cybwu",
+  "android": {
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.4.0/Nyx.apk",
+    "sha256": "38cf617b803dce77fe558687041534dc9ae40d0ac77e7b75447730501a6748f2",
+    "size": 30671899
+  },
+  "windows": {
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.4.0/Nyx.exe",
+    "sha256": "5f693012c1c4ba612ae522694e9ac25480c989acb17e1766babcfbb022b62c79",
+    "size": 15645184
+  }
+}
