@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.6.1",
-  "version_code": 601,
-  "published_at": "2026-12-03T23:35:14Z",
-  "notes": "release: v0.6.1 — menu ⋮ au style du thème, « Rechercher », page d'accueil lisible en thème clair\n\nFaçonné par Cybwu",
+  "version": "v0.7.0",
+  "version_code": 700,
+  "published_at": "2026-12-03T23:55:34Z",
+  "notes": "release: v0.7.0 — bloqueur de pubs renforcé, import des mots de passe Chrome/Brave\n\nPopups et pop-unders bloqués, redirections publicitaires arrêtées,\nbannières et murs anti-bloqueur masqués, listes tenues à jour,\n« Autoriser ce site » dans le menu ⋮. Import des identifiants Chrome/Brave\ndepuis les Paramètres, avec barre de progression.\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.6.1/Nyx.apk",
-    "sha256": "e13f231bede7fd732a92498ae7e6bda8785a2d0d703443d54f4de339454a2852",
-    "size": 30755795
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.7.0/Nyx.apk",
+    "sha256": "2c810596457b546e940279f839ac85774b228c317da149fc14e0a13cad41f29d",
+    "size": 31841813
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.6.1/Nyx.exe",
-    "sha256": "3c1bae2889da1b63af31d2ef6728759a123de0b3cde115211d6f43731bd6052b",
-    "size": 15665664
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.7.0/Nyx.exe",
+    "sha256": "c86b0cc1206c0cdf439a1a85157a7cc2740f5ccd50391001239921357c4fd52a",
+    "size": 15986176
   }
 }
