@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.6.0",
-  "version_code": 600,
-  "published_at": "2026-12-03T23:25:45Z",
-  "notes": "release: v0.6.0 — dessins aux couleurs du thème WuOS\n\nFaçonné par Cybwu",
+  "version": "v0.6.1",
+  "version_code": 601,
+  "published_at": "2026-12-03T23:35:14Z",
+  "notes": "release: v0.6.1 — menu ⋮ au style du thème, « Rechercher », page d'accueil lisible en thème clair\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.6.0/Nyx.apk",
-    "sha256": "d4fe2c4412e3bb99eea9b020a65b83d01014095dd51efb7cc31f376a8203e443",
-    "size": 30753503
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.6.1/Nyx.apk",
+    "sha256": "e13f231bede7fd732a92498ae7e6bda8785a2d0d703443d54f4de339454a2852",
+    "size": 30755795
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.6.0/Nyx.exe",
-    "sha256": "b0368b59570e7e5c09e699534f79366282b0a4dd5cb09481197a9e437609af4c",
-    "size": 15661056
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.6.1/Nyx.exe",
+    "sha256": "3c1bae2889da1b63af31d2ef6728759a123de0b3cde115211d6f43731bd6052b",
+    "size": 15665664
   }
 }
