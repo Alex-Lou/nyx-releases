@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.5.0",
-  "version_code": 500,
-  "published_at": "2026-12-03T22:34:57Z",
-  "notes": "release: v0.5.0 — suivre le thème WuOS, miniature automatique des vidéos\n\nFaçonné par Cybwu",
+  "version": "v0.5.1",
+  "version_code": 501,
+  "published_at": "2026-12-03T22:57:06Z",
+  "notes": "release: v0.5.1 — vérification des mises à jour à chaque lancement, fenêtre de proposition\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.5.0/Nyx.apk",
-    "sha256": "52876361b573662c071ab0973f8fcca7aca363d902564c63f50b3f47b4378c9a",
-    "size": 30741983
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.5.1/Nyx.apk",
+    "sha256": "5c3d0f378bc677d3d87caba03269c1d9f64a4482465b2bb1e03964d217294e8a",
+    "size": 30743803
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.5.0/Nyx.exe",
-    "sha256": "c89e5d8d33a6ca2159113c133eb4686a9970b6f237bfce809c0aa0a3f4beeeb4",
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.5.1/Nyx.exe",
+    "sha256": "03a2014e6e04ccb121c91105d3015292dc07d1f7efd69bfd90014579e76c67c8",
     "size": 15652864
   }
 }
