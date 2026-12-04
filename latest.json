@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.8.1",
-  "version_code": 801,
-  "published_at": "2026-12-04T01:24:06Z",
-  "notes": "release: v0.8.1 — messages, onglets et console au style Nyx\n\nFaçonné par Cybwu",
+  "version": "v0.8.2",
+  "version_code": 802,
+  "published_at": "2026-12-04T01:43:18Z",
+  "notes": "release: v0.8.2 — pubs : plus aucun onglet surprise, plus jamais Chrome\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.8.1/Nyx.apk",
-    "sha256": "3656c99a3b60aee2ace28d828afdd767487decc0036b57b027730781272fe002",
-    "size": 31915151
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.8.2/Nyx.apk",
+    "sha256": "d1a23446fdef87817129b737f3c28efaf3d67298eb45096383e8062fd612eb6b",
+    "size": 33673067
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.8.1/Nyx.exe",
-    "sha256": "bd3eb7eb2b31c0a8561a3546c7326532feb647053fcf65ae466fb666a7048d4f",
-    "size": 16125440
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.8.2/Nyx.exe",
+    "sha256": "a3c5031f159835e0e82017ea0506bd77410bfc04d64765dbd9eadb18d573bb8a",
+    "size": 16124928
   }
 }
