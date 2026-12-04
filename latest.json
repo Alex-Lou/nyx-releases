@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.8.3",
-  "version_code": 803,
-  "published_at": "2026-12-04T01:57:26Z",
-  "notes": "release: v0.8.3 — pubs bloquées sur place (la vidéo continue), mise à jour en haut des Paramètres\n\nFaçonné par Cybwu",
+  "version": "v0.8.4",
+  "version_code": 804,
+  "published_at": "2026-12-04T02:12:04Z",
+  "notes": "release: v0.8.4 — anti-stickers : pubs collées à l'écran masquées\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.8.3/Nyx.apk",
-    "sha256": "ebe80fe8c766c45750f970c73ed3df94d0c35ec793db46a241e404a612d8a31e",
-    "size": 33674895
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.8.4/Nyx.apk",
+    "sha256": "7ee8a516bc2559056c1f07f097a78ecace464a97e93b762c0eafe34fc0dfde83",
+    "size": 33676459
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.8.3/Nyx.exe",
-    "sha256": "5e3c6e4a8d61c9af6b7d208396e4601948aacb2e3242d4f192c4ae93419224bc",
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.8.4/Nyx.exe",
+    "sha256": "1a23e5c0ed6af9f1c1faf7d4903c814262cbf6936a374ebc38caba28fb1419f5",
     "size": 16124928
   }
 }
