@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.15.0",
-  "version_code": 1500,
-  "published_at": "2026-12-04T17:51:11Z",
-  "notes": "release: v0.15.0 — PC au niveau du téléphone : onglets retrouvés, onglets privés, suggestions, vue des onglets, rouvrir, mode lecture, sites en sombre, raccourcis de l'accueil\n\nFaçonné par Cybwu",
+  "version": "v0.15.1",
+  "version_code": 1501,
+  "published_at": "2026-12-04T18:26:18Z",
+  "notes": "release: v0.15.1 — PC : journal de plantage, capture des aperçus plus prudente\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.15.0/Nyx.apk",
-    "sha256": "6a28dff8485f08fcc5607740ecd5457a54e60cfaa69419d34d32c4a8d3330bb6",
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.15.1/Nyx.apk",
+    "sha256": "879da9a312e88e3f4614023524cb54db9ddbc81b14dce584d78a717c7f728f12",
     "size": 37405499
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.15.0/Nyx.exe",
-    "sha256": "31f09232cf35a1bea0d96cee425ec7a1fe61a96cd056d58beca806d6e3e63f89",
-    "size": 20725248
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.15.1/Nyx.exe",
+    "sha256": "c2bd9989d348335dd8618d91733f1b287ac7757e18d02a3b5fcf0ef4da653179",
+    "size": 20743680
   }
 }
