@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.8.0",
-  "version_code": 800,
-  "published_at": "2026-12-04T00:43:43Z",
-  "notes": "release: v0.8.0 — 7 thèmes 3D, Tourbillon et la bulle d'ambiance\n\nFlux, Sphère, Tesseract, Géode, Topographie, Méduses, Système solaire et\nTourbillon rejoignent la page d'accueil ; bulle en bas de page pour\nchoisir l'ambiance (Valider / Annuler). Qualité ajustée seule selon\nl'appareil.\n\nFaçonné par Cybwu",
+  "version": "v0.8.1",
+  "version_code": 801,
+  "published_at": "2026-12-04T01:24:06Z",
+  "notes": "release: v0.8.1 — messages, onglets et console au style Nyx\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.8.0/Nyx.apk",
-    "sha256": "43e3b6a8e82716e6c53a5cc97118a76c579c823138afb1d8159958de94489b51",
-    "size": 31915147
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.8.1/Nyx.apk",
+    "sha256": "3656c99a3b60aee2ace28d828afdd767487decc0036b57b027730781272fe002",
+    "size": 31915151
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.8.0/Nyx.exe",
-    "sha256": "220d1290ba24430cace2c8a8861284ac0628c6deca583b84d46af4955268e585",
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.8.1/Nyx.exe",
+    "sha256": "bd3eb7eb2b31c0a8561a3546c7326532feb647053fcf65ae466fb666a7048d4f",
     "size": 16125440
   }
 }
