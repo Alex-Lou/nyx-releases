@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.10.0",
-  "version_code": 1000,
-  "published_at": "2026-12-04T10:12:28Z",
-  "notes": "release: v0.10.0 — onglets retrouvés au démarrage, navigation privée, suggestions dans la barre d'adresse\n\nFaçonné par Cybwu",
+  "version": "v0.11.0",
+  "version_code": 1100,
+  "published_at": "2026-12-04T10:26:11Z",
+  "notes": "release: v0.11.0 — NyxGuard sur PC au niveau du téléphone : pubs bloquées sur place, popups piégées, stickers, dialogues, Autoriser ce site\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.10.0/Nyx.apk",
-    "sha256": "d0e7c214b5c23c8cf9f8c184e7ea3dbc3b54239745500d87e701f863084b5ee1",
-    "size": 33834671
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.11.0/Nyx.apk",
+    "sha256": "5ee5d8e726ae2bb7f3c77a12d931618fed10492884bd78ad009c2377da0ca799",
+    "size": 33839795
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.10.0/Nyx.exe",
-    "sha256": "e8a3d905df46162302710ba4e9ac8f6219e61ce485e132803de374a42fb24ba9",
-    "size": 16162304
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.11.0/Nyx.exe",
+    "sha256": "a59257b79872936b5800a9f5d37da7098de57ebbfc767521da77af5c7bdb7784",
+    "size": 17178624
   }
 }
