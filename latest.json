@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.13.0",
-  "version_code": 1300,
-  "published_at": "2026-12-04T12:59:58Z",
-  "notes": "release: v0.13.0 — écran Téléchargements, économie de données, recherche vocale et QR, fini la pub DuckDuckGo\n\nFaçonné par Cybwu",
+  "version": "v0.14.0",
+  "version_code": 1400,
+  "published_at": "2026-12-04T14:27:01Z",
+  "notes": "release: v0.14.0 — raccourcis discrets, barre en bas et gestes, grille d'onglets, widget de recherche, introduction, adresses, sauvegarde chiffrée du coffre, envoyer un onglet\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.13.0/Nyx.apk",
-    "sha256": "405d58543917bca0803d13738d0d83c5306e118df9cdf5946262f6dd3c00dd11",
-    "size": 36327919
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.14.0/Nyx.apk",
+    "sha256": "2ac575656ae2e8523304104f07c51b29cfe780b90fe9fe539c92cb0957c01b2e",
+    "size": 37430751
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.13.0/Nyx.exe",
-    "sha256": "7f857a890ff082be72e41d3e848d9f53c9f483529ee966f35fe5ef0b27be889a",
-    "size": 19369472
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.14.0/Nyx.exe",
+    "sha256": "84d980bf150908c166eace46e3a3064cb69fa9cc2377d9a1053ed7fc8a91d086",
+    "size": 19934720
   }
 }
