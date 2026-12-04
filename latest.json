@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.9.2",
-  "version_code": 902,
-  "published_at": "2026-12-04T08:47:49Z",
-  "notes": "release: v0.9.2 — import des mots de passe : chargement, coche animée, vibration\n\nFaçonné par Cybwu",
+  "version": "v0.9.3",
+  "version_code": 903,
+  "published_at": "2026-12-04T09:21:18Z",
+  "notes": "release: v0.9.3 — mises à jour détectées plus vite (toutes les 15 min au retour dans l'app)\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.9.2/Nyx.apk",
-    "sha256": "67a64d66319e778648585302574551e06fb0e55f1306f0afb788b2723427e472",
-    "size": 33777367
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.9.3/Nyx.apk",
+    "sha256": "7e9461d0efc84849635f82583aecd7660b14404aea4965b8974c52cf6996d95b",
+    "size": 33777455
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.9.2/Nyx.exe",
-    "sha256": "e129089a9e1c3caba59e4f35cf68f7be60b58e13bac1550253793576b4c697e9",
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.9.3/Nyx.exe",
+    "sha256": "ac0e1eafdf23dd1415faef62b634f83d3c21775f064a6dfd4a8d9f1c3b8068a9",
     "size": 16162304
   }
 }
