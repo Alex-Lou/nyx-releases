@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.8.2",
-  "version_code": 802,
-  "published_at": "2026-12-04T01:43:18Z",
-  "notes": "release: v0.8.2 — pubs : plus aucun onglet surprise, plus jamais Chrome\n\nFaçonné par Cybwu",
+  "version": "v0.8.3",
+  "version_code": 803,
+  "published_at": "2026-12-04T01:57:26Z",
+  "notes": "release: v0.8.3 — pubs bloquées sur place (la vidéo continue), mise à jour en haut des Paramètres\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.8.2/Nyx.apk",
-    "sha256": "d1a23446fdef87817129b737f3c28efaf3d67298eb45096383e8062fd612eb6b",
-    "size": 33673067
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.8.3/Nyx.apk",
+    "sha256": "ebe80fe8c766c45750f970c73ed3df94d0c35ec793db46a241e404a612d8a31e",
+    "size": 33674895
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.8.2/Nyx.exe",
-    "sha256": "a3c5031f159835e0e82017ea0506bd77410bfc04d64765dbd9eadb18d573bb8a",
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.8.3/Nyx.exe",
+    "sha256": "5e3c6e4a8d61c9af6b7d208396e4601948aacb2e3242d4f192c4ae93419224bc",
     "size": 16124928
   }
 }
