@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.9.1",
-  "version_code": 901,
-  "published_at": "2026-12-04T03:10:38Z",
-  "notes": "release: v0.9.1 — accueil lisible : titre et recherche en haut, animation dessous\n\nFaçonné par Cybwu",
+  "version": "v0.9.2",
+  "version_code": 902,
+  "published_at": "2026-12-04T08:47:49Z",
+  "notes": "release: v0.9.2 — import des mots de passe : chargement, coche animée, vibration\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.9.1/Nyx.apk",
-    "sha256": "3d0423f5a672d71afbaaaa706dcd537c6e7ff7945cb8ac0b6b54e664c98fd9e6",
-    "size": 33776491
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.9.2/Nyx.apk",
+    "sha256": "67a64d66319e778648585302574551e06fb0e55f1306f0afb788b2723427e472",
+    "size": 33777367
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.9.1/Nyx.exe",
-    "sha256": "d02cd15a424e18309666b0956f34193ac0ab98360195227ac1c51e2fa7a34472",
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.9.2/Nyx.exe",
+    "sha256": "e129089a9e1c3caba59e4f35cf68f7be60b58e13bac1550253793576b4c697e9",
     "size": 16162304
   }
 }
