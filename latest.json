@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.8.5",
-  "version_code": 805,
-  "published_at": "2026-12-04T02:23:46Z",
-  "notes": "release: v0.8.5 — mises à jour en tête des Paramètres, bilan d'installation\n\nFaçonné par Cybwu",
+  "version": "v0.9.0",
+  "version_code": 900,
+  "published_at": "2026-12-04T02:56:46Z",
+  "notes": "release: v0.9.0 — NyxGuard : 45 techniques de pub cataloguées, parades contre les pièges à clic, tab-under, boucles de dialogues, pubs vidéo, WebSocket, service workers\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.8.5/Nyx.apk",
-    "sha256": "db763fe6bec20161bfb7ea932888aaefbd3eca47e0dd0732df991fe12a797e9f",
-    "size": 33677835
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.9.0/Nyx.apk",
+    "sha256": "9541e2c42dd78f70cc678f9b61a7c397509e6f877268887c46d7d4b81b206802",
+    "size": 33775999
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.8.5/Nyx.exe",
-    "sha256": "9b190f22710b7e199145def307e619ab42c8507f5edb662c63b55b70e73db0fe",
-    "size": 16124928
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.9.0/Nyx.exe",
+    "sha256": "985ec74660b920a102da5d31a1086c57711c1e74b2a381b96b3d2f7260a04b3f",
+    "size": 16162304
   }
 }
