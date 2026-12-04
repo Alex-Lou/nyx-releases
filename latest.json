@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.11.0",
-  "version_code": 1100,
-  "published_at": "2026-12-04T10:26:11Z",
-  "notes": "release: v0.11.0 — NyxGuard sur PC au niveau du téléphone : pubs bloquées sur place, popups piégées, stickers, dialogues, Autoriser ce site\n\nFaçonné par Cybwu",
+  "version": "v0.11.1",
+  "version_code": 1101,
+  "published_at": "2026-12-04T10:51:05Z",
+  "notes": "release: v0.11.1 — correctif : Nyx plantait au lancement sur Android depuis la v0.10.0\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.11.0/Nyx.apk",
-    "sha256": "5ee5d8e726ae2bb7f3c77a12d931618fed10492884bd78ad009c2377da0ca799",
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.11.1/Nyx.apk",
+    "sha256": "0f9b576f5e3d5706da76748c3e21734750f0ed925652f1fab1547bb82279f528",
     "size": 33839795
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.11.0/Nyx.exe",
-    "sha256": "a59257b79872936b5800a9f5d37da7098de57ebbfc767521da77af5c7bdb7784",
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.11.1/Nyx.exe",
+    "sha256": "11b19ada448daf46f65fbb091f74c0371eb4a943ce330845f628154104dfb901",
     "size": 17178624
   }
 }
