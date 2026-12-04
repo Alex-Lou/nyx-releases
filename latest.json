@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.15.2",
-  "version_code": 1502,
-  "published_at": "2026-12-04T18:56:19Z",
-  "notes": "release: v0.15.2 — PC : traçage des plantages (balises), pour corriger le plantage de la v0.15\n\nFaçonné par Cybwu",
+  "version": "v0.15.4",
+  "version_code": 1504,
+  "published_at": "2026-12-04T19:37:44Z",
+  "notes": "release: v0.15.4 — PC : version prudente contre le plantage du moteur web (remplace la v0.15.3 non publiée)\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.15.2/Nyx.apk",
-    "sha256": "943eea01108f02cffcd4446c19e3638c8e8fd74cf04f546f30c15e898f9071dc",
-    "size": 37405503
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.15.4/Nyx.apk",
+    "sha256": "a46dcc56a6f6e01fb96e4616621ff9dc4e5b29b5208302a34747aed19d29ee02",
+    "size": 37405499
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.15.2/Nyx.exe",
-    "sha256": "8851b766f9d4729a64131c58820e100cb2b5eeab86a1a224ef39a92722186025",
-    "size": 20789760
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.15.4/Nyx.exe",
+    "sha256": "3cdded2124cb6b0396f7b29a6d7c2f5d95702e5ca0b1d65d5b2341ae90388b3d",
+    "size": 20767232
   }
 }
