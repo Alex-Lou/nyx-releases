@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.12.1",
-  "version_code": 1201,
-  "published_at": "2026-12-04T11:50:27Z",
-  "notes": "release: v0.12.1 — Méduses, l'ambiance par défaut\n\nFaçonné par Cybwu",
+  "version": "v0.13.0",
+  "version_code": 1300,
+  "published_at": "2026-12-04T12:59:58Z",
+  "notes": "release: v0.13.0 — écran Téléchargements, économie de données, recherche vocale et QR, fini la pub DuckDuckGo\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.12.1/Nyx.apk",
-    "sha256": "92bbee44d9d1a58a552cfe61a744a01b2be2ae49371afae233e7384162f4892d",
-    "size": 36282472
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.13.0/Nyx.apk",
+    "sha256": "405d58543917bca0803d13738d0d83c5306e118df9cdf5946262f6dd3c00dd11",
+    "size": 36327919
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.12.1/Nyx.exe",
-    "sha256": "56852335a89627a39aa6e9e08c8e7c4918a919e2f37f330a162d528f5905f53b",
-    "size": 19367936
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.13.0/Nyx.exe",
+    "sha256": "7f857a890ff082be72e41d3e848d9f53c9f483529ee966f35fe5ef0b27be889a",
+    "size": 19369472
   }
 }
