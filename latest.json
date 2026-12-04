@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.11.1",
-  "version_code": 1101,
-  "published_at": "2026-12-04T10:51:05Z",
-  "notes": "release: v0.11.1 — correctif : Nyx plantait au lancement sur Android depuis la v0.10.0\n\nFaçonné par Cybwu",
+  "version": "v0.12.0",
+  "version_code": 1200,
+  "published_at": "2026-12-04T11:11:36Z",
+  "notes": "release: v0.12.0 — mode lecture, sites en sombre, pack sûreté : anti-phishing, sosies, HTTPS d'abord, alertes téléchargements, anti-empreinte, pays et dark web bloqués\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.11.1/Nyx.apk",
-    "sha256": "0f9b576f5e3d5706da76748c3e21734750f0ed925652f1fab1547bb82279f528",
-    "size": 33839795
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.12.0/Nyx.apk",
+    "sha256": "230206852f6b295b1664e3e9fbe623541f30f7ca6e050fecb18e149787ee239b",
+    "size": 36282356
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.11.1/Nyx.exe",
-    "sha256": "11b19ada448daf46f65fbb091f74c0371eb4a943ce330845f628154104dfb901",
-    "size": 17178624
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.12.0/Nyx.exe",
+    "sha256": "ac4bc923e8cab23682b931de85b34f3998a83fbe46a74bd319a9731a9d01ccb8",
+    "size": 19367424
   }
 }
