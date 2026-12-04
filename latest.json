@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.9.3",
-  "version_code": 903,
-  "published_at": "2026-12-04T09:21:18Z",
-  "notes": "release: v0.9.3 — mises à jour détectées plus vite (toutes les 15 min au retour dans l'app)\n\nFaçonné par Cybwu",
+  "version": "v0.10.0",
+  "version_code": 1000,
+  "published_at": "2026-12-04T10:12:28Z",
+  "notes": "release: v0.10.0 — onglets retrouvés au démarrage, navigation privée, suggestions dans la barre d'adresse\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.9.3/Nyx.apk",
-    "sha256": "7e9461d0efc84849635f82583aecd7660b14404aea4965b8974c52cf6996d95b",
-    "size": 33777455
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.10.0/Nyx.apk",
+    "sha256": "d0e7c214b5c23c8cf9f8c184e7ea3dbc3b54239745500d87e701f863084b5ee1",
+    "size": 33834671
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.9.3/Nyx.exe",
-    "sha256": "ac0e1eafdf23dd1415faef62b634f83d3c21775f064a6dfd4a8d9f1c3b8068a9",
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.10.0/Nyx.exe",
+    "sha256": "e8a3d905df46162302710ba4e9ac8f6219e61ce485e132803de374a42fb24ba9",
     "size": 16162304
   }
 }
