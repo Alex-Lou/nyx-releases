@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.17.0",
-  "version_code": 1700,
-  "published_at": "2026-12-05T22:47:47Z",
-  "notes": "release: v0.17.0 — Réglages en catégories avec recherche, choix du splash 3D (Constellation par défaut) sur téléphone et PC\n\nFaçonné par Cybwu",
+  "version": "v0.17.1",
+  "version_code": 1701,
+  "published_at": "2026-12-05T23:00:24Z",
+  "notes": "release: v0.17.1 — PC : vrai installateur (Nyx-Setup.exe), mise à jour automatique silencieuse, plus aucune lecture du zoom dans le moteur\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.17.0/Nyx.apk",
-    "sha256": "7bc2715cb6bc0776d5d890b57cadbcc5e0bc6dcb700b89dd9e4a5721e4ab82f1",
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.17.1/Nyx.apk",
+    "sha256": "5c233b4f3a5fb1e95aa5a7352d207c16c2a3bd07de93d3425af78a1ce8916e16",
     "size": 37939388
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.17.0/Nyx.exe",
-    "sha256": "ea4405d429bf45053d41cdab0030b1d0434b59086cd4b8e5f9a43dcc104eef72",
-    "size": 21667840
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.17.1/Nyx.exe",
+    "sha256": "65a76a649a3ba81843c0dc3e991d376f8bacdb1b82e456d4b7650bbf55d517e8",
+    "size": 21669888
   }
 }
