@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.19.2",
-  "version_code": 1902,
-  "published_at": "2026-12-06T13:04:12Z",
-  "notes": "release: v0.19.2 — Téléphone : WuOS peut remplir les pages de Nyx, transfert des mots de passe vers WuOS\n\nFaçonné par Cybwu",
+  "version": "v0.19.3",
+  "version_code": 1903,
+  "published_at": "2026-12-06T13:16:52Z",
+  "notes": "release: v0.19.3 — Téléphone : téléchargement des fichiers fabriqués par la page (export des mots de passe de Google…), partage direct vers WuOS\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.19.2/Nyx.apk",
-    "sha256": "5f32e6592a1bf63356aede0542b66b6e1a995848dfc9745d7a280b7d1920eaf9",
-    "size": 38075428
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.19.3/Nyx.apk",
+    "sha256": "95343f76c08209e299fda661bffd47936575bc1040af75a85353eb57e9647e89",
+    "size": 38079028
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.19.2/Nyx.exe",
-    "sha256": "cb36975ebdaaea896f640cbde65f8ff85d1a5b366b82406c89b25db791164f24",
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.19.3/Nyx.exe",
+    "sha256": "644fd52adf0f6ebda3a995c0f30a423c3c56e55c71292afa05a7f865dfe66ced",
     "size": 21735936
   }
 }
