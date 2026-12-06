@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.18.3",
-  "version_code": 1803,
-  "published_at": "2026-12-06T10:56:01Z",
-  "notes": "release: v0.18.3 — PC : une erreur interne ne ferme plus Nyx (cause affichée) ; téléphone : Nyx seul gestionnaire de mots de passe, propose d'être le navigateur par défaut\n\nFaçonné par Cybwu",
+  "version": "v0.19.0",
+  "version_code": 1900,
+  "published_at": "2026-12-06T12:00:40Z",
+  "notes": "release: v0.19.0 — Messages de Nyx dans son propre design (bulles claires, détails pour les techs repliables) sur PC et téléphone\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.18.3/Nyx.apk",
-    "sha256": "d4a5b0580494b9af625ee2ff5ef2ccdd275e9a41f37560721e4778b4296afcf6",
-    "size": 38044484
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.19.0/Nyx.apk",
+    "sha256": "54b54b3ca755dd16d2d4d107d98bba6aa3d2d506647b10848b6df967225d98ba",
+    "size": 38068868
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.18.3/Nyx.exe",
-    "sha256": "f75ac3d020f5467c934c19a569615d7bf9d833e86c715d449a2c81e11b3976e4",
-    "size": 21681152
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.19.0/Nyx.exe",
+    "sha256": "9805d202ff13a22abfdb7bddd353b40890ddd30911aa9d68b507466baa7dc860",
+    "size": 21735936
   }
 }
