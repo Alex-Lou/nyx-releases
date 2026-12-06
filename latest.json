@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.19.1",
-  "version_code": 1901,
-  "published_at": "2026-12-06T12:35:04Z",
-  "notes": "release: v0.19.1 — Téléphone : l'animation d'ouverture se joue en entier à chaque ouverture de Nyx\n\nFaçonné par Cybwu",
+  "version": "v0.19.2",
+  "version_code": 1902,
+  "published_at": "2026-12-06T13:04:12Z",
+  "notes": "release: v0.19.2 — Téléphone : WuOS peut remplir les pages de Nyx, transfert des mots de passe vers WuOS\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.19.1/Nyx.apk",
-    "sha256": "6964e5734ada597edbf11c7bc27f0b8843694a7bc3a507e7a87b9590acc57cc2",
-    "size": 38068864
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.19.2/Nyx.apk",
+    "sha256": "5f32e6592a1bf63356aede0542b66b6e1a995848dfc9745d7a280b7d1920eaf9",
+    "size": 38075428
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.19.1/Nyx.exe",
-    "sha256": "51dc1da66f9813379ed78f226b899e92cb02286f727598216be3517f23b1e626",
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.19.2/Nyx.exe",
+    "sha256": "cb36975ebdaaea896f640cbde65f8ff85d1a5b366b82406c89b25db791164f24",
     "size": 21735936
   }
 }
