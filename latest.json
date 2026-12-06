@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.19.7",
-  "version_code": 1907,
-  "published_at": "2026-12-06T17:52:20Z",
-  "notes": "release: v0.19.7 — PC : DNS chiffré et nom de site caché comme Chrome ; page Nyx quand un site ne répond pas (plus la page d'Edge)\n\nFaçonné par Cybwu",
+  "version": "v0.19.8",
+  "version_code": 1908,
+  "published_at": "2026-12-06T18:21:49Z",
+  "notes": "release: v0.19.8 — PC : correctif du plantage du moteur à la fermeture d'un onglet (vraie cause trouvée) ; une bulle ne bloque plus la barre\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.19.7/Nyx.apk",
-    "sha256": "005084a4b2e1ae4fcfce198d4dbf6c9ce1114f0377fbe30d5401a145ebcb555b",
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.19.8/Nyx.apk",
+    "sha256": "2be0730249f35600cf8fdbe46c9c30292728cc038bc0e6d663c7841e6efaf2b3",
     "size": 38096364
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.19.7/Nyx.exe",
-    "sha256": "ed5b95618c2b7cecca77e3c71adcfdfb9178a57a906c9028d31f199b9b7e5919",
-    "size": 21741056
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.19.8/Nyx.exe",
+    "sha256": "449fca5eaffe29f51f12cb7594f96430a22fb17109e797820489632e4ae4b1a3",
+    "size": 21931520
   }
 }
