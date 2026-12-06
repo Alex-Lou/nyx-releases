@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.17.1",
-  "version_code": 1701,
-  "published_at": "2026-12-05T23:00:24Z",
-  "notes": "release: v0.17.1 — PC : vrai installateur (Nyx-Setup.exe), mise à jour automatique silencieuse, plus aucune lecture du zoom dans le moteur\n\nFaçonné par Cybwu",
+  "version": "v0.18.0",
+  "version_code": 1800,
+  "published_at": "2026-12-06T00:19:27Z",
+  "notes": "release: v0.18.0 — Installateur PC fait maison (lune en particules 3D, options, import, désinstallation propre) ; téléphone : « + » sur le carré des onglets\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.17.1/Nyx.apk",
-    "sha256": "5c233b4f3a5fb1e95aa5a7352d207c16c2a3bd07de93d3425af78a1ce8916e16",
-    "size": 37939388
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.18.0/Nyx.apk",
+    "sha256": "e0ae2d5bf4f8cc4573814e687480fddab4e213bfc0ba4e16954169f590e54402",
+    "size": 38034656
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.17.1/Nyx.exe",
-    "sha256": "65a76a649a3ba81843c0dc3e991d376f8bacdb1b82e456d4b7650bbf55d517e8",
-    "size": 21669888
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.18.0/Nyx.exe",
+    "sha256": "517bfd95fdfc7ee3f3e960ce5c21eb3b2e0d5ec2adb9fecac05d49a144987549",
+    "size": 21678080
   }
 }
