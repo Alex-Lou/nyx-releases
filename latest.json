@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.19.5",
-  "version_code": 1905,
-  "published_at": "2026-12-06T14:16:36Z",
-  "notes": "release: v0.19.5 — Téléphone : « Ouvert dans un nouvel onglet » mène à la grille des onglets ; saisie WuOS réappliquée au retour\n\nFaçonné par Cybwu",
+  "version": "v0.19.6",
+  "version_code": 1906,
+  "published_at": "2026-12-06T14:44:01Z",
+  "notes": "release: v0.19.6 — Téléphone : mise à jour proposée après l'animation d'ouverture, en bulle Nyx\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.19.5/Nyx.apk",
-    "sha256": "15bf694793e517f56aeeeb5065b24014554194d4da371091081c4f461e7acabb",
-    "size": 38079976
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.19.6/Nyx.apk",
+    "sha256": "c5ffa8a03dd4b10dfb946652f041bc421527bdf37e9ad36997add7410e77de3b",
+    "size": 38096364
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.19.5/Nyx.exe",
-    "sha256": "639639337c00198471c442807524ce4de51d25a3720d00472d8e1f1a088e308e",
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.19.6/Nyx.exe",
+    "sha256": "65f1410533fa131740608f770ed27cd3db159fdffbfc1cf5ac73984ebd2a21e3",
     "size": 21735936
   }
 }
