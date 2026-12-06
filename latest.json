@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.19.0",
-  "version_code": 1900,
-  "published_at": "2026-12-06T12:00:40Z",
-  "notes": "release: v0.19.0 — Messages de Nyx dans son propre design (bulles claires, détails pour les techs repliables) sur PC et téléphone\n\nFaçonné par Cybwu",
+  "version": "v0.19.1",
+  "version_code": 1901,
+  "published_at": "2026-12-06T12:35:04Z",
+  "notes": "release: v0.19.1 — Téléphone : l'animation d'ouverture se joue en entier à chaque ouverture de Nyx\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.19.0/Nyx.apk",
-    "sha256": "54b54b3ca755dd16d2d4d107d98bba6aa3d2d506647b10848b6df967225d98ba",
-    "size": 38068868
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.19.1/Nyx.apk",
+    "sha256": "6964e5734ada597edbf11c7bc27f0b8843694a7bc3a507e7a87b9590acc57cc2",
+    "size": 38068864
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.19.0/Nyx.exe",
-    "sha256": "9805d202ff13a22abfdb7bddd353b40890ddd30911aa9d68b507466baa7dc860",
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.19.1/Nyx.exe",
+    "sha256": "51dc1da66f9813379ed78f226b899e92cb02286f727598216be3517f23b1e626",
     "size": 21735936
   }
 }
