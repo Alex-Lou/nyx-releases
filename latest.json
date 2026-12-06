@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.19.6",
-  "version_code": 1906,
-  "published_at": "2026-12-06T14:44:01Z",
-  "notes": "release: v0.19.6 — Téléphone : mise à jour proposée après l'animation d'ouverture, en bulle Nyx\n\nFaçonné par Cybwu",
+  "version": "v0.19.7",
+  "version_code": 1907,
+  "published_at": "2026-12-06T17:52:20Z",
+  "notes": "release: v0.19.7 — PC : DNS chiffré et nom de site caché comme Chrome ; page Nyx quand un site ne répond pas (plus la page d'Edge)\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.19.6/Nyx.apk",
-    "sha256": "c5ffa8a03dd4b10dfb946652f041bc421527bdf37e9ad36997add7410e77de3b",
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.19.7/Nyx.apk",
+    "sha256": "005084a4b2e1ae4fcfce198d4dbf6c9ce1114f0377fbe30d5401a145ebcb555b",
     "size": 38096364
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.19.6/Nyx.exe",
-    "sha256": "65f1410533fa131740608f770ed27cd3db159fdffbfc1cf5ac73984ebd2a21e3",
-    "size": 21735936
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.19.7/Nyx.exe",
+    "sha256": "ed5b95618c2b7cecca77e3c71adcfdfb9178a57a906c9028d31f199b9b7e5919",
+    "size": 21741056
   }
 }
