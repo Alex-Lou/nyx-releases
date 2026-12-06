@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.20.0",
-  "version_code": 2000,
-  "published_at": "2026-12-06T18:33:20Z",
-  "notes": "release: v0.20.0 — PC : plus rien d'Edge — pages d'erreur, certificats, clic droit, téléchargements, autorisations, identifiants, zoom et recherche Ctrl+F à la façon de Nyx\n\nFaçonné par Cybwu",
+  "version": "v0.20.1",
+  "version_code": 2001,
+  "published_at": "2026-12-06T20:25:34Z",
+  "notes": "release: v0.20.1 — Téléphone : pastille de téléchargement Nyx (progression, Ouvrir) et adresse du fichier dans la barre\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.20.0/Nyx.apk",
-    "sha256": "83dc7a7cd8a0c0206232411242e64ab03afbffeee66c34db7f5c3e59c0b1bb38",
-    "size": 38096360
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.20.1/Nyx.apk",
+    "sha256": "ca91ac05fa9c5837c50103c1e29aa235b8a89b1ab20168fcc2a3532454e39021",
+    "size": 38121944
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.20.0/Nyx.exe",
-    "sha256": "48d22d006e84d4a9de1a94f951ddbc6f90847ca2a662b31a07808cd757a4dd99",
-    "size": 21931520
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.20.1/Nyx.exe",
+    "sha256": "4e3ef56d1cd7c5277647c412834e944377baaf88566e90433dbf06cacfa6641a",
+    "size": 21936640
   }
 }
