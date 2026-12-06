@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.18.2",
-  "version_code": 1802,
-  "published_at": "2026-12-06T01:54:29Z",
-  "notes": "release: v0.18.2 — PC : rapport de plantage avec la pile des appels ; après un plantage, les onglets restent en sommeil\n\nFaçonné par Cybwu",
+  "version": "v0.18.3",
+  "version_code": 1803,
+  "published_at": "2026-12-06T10:56:01Z",
+  "notes": "release: v0.18.3 — PC : une erreur interne ne ferme plus Nyx (cause affichée) ; téléphone : Nyx seul gestionnaire de mots de passe, propose d'être le navigateur par défaut\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.18.2/Nyx.apk",
-    "sha256": "3b50887b14eacab3a20b4c9918906782ffbac5b6f7cda2a58fdc58de36f9e597",
-    "size": 38034656
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.18.3/Nyx.apk",
+    "sha256": "d4a5b0580494b9af625ee2ff5ef2ccdd275e9a41f37560721e4778b4296afcf6",
+    "size": 38044484
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.18.2/Nyx.exe",
-    "sha256": "7401e965bc8d4cd4f4ee3b134f61eaedf4b6746c896028f9b749f99073d1c389",
-    "size": 21661696
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.18.3/Nyx.exe",
+    "sha256": "f75ac3d020f5467c934c19a569615d7bf9d833e86c715d449a2c81e11b3976e4",
+    "size": 21681152
   }
 }
