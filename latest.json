@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.19.4",
-  "version_code": 1904,
-  "published_at": "2026-12-06T14:05:25Z",
-  "notes": "release: v0.19.4 — Téléphone : coffre partagé en silence avec WuOS (vrai WuOS vérifié par certificat)\n\nFaçonné par Cybwu",
+  "version": "v0.19.5",
+  "version_code": 1905,
+  "published_at": "2026-12-06T14:16:36Z",
+  "notes": "release: v0.19.5 — Téléphone : « Ouvert dans un nouvel onglet » mène à la grille des onglets ; saisie WuOS réappliquée au retour\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.19.4/Nyx.apk",
-    "sha256": "cb86268565d84d69a7b35d09de19a30b50eceb4765c6c96aed265f0280eebf3f",
-    "size": 38079576
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.19.5/Nyx.apk",
+    "sha256": "15bf694793e517f56aeeeb5065b24014554194d4da371091081c4f461e7acabb",
+    "size": 38079976
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.19.4/Nyx.exe",
-    "sha256": "9a4b41df1bbf6823ddb4a21e34e95a4459a348cfd710036faa53b4365342a368",
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.19.5/Nyx.exe",
+    "sha256": "639639337c00198471c442807524ce4de51d25a3720d00472d8e1f1a088e308e",
     "size": 21735936
   }
 }
