@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.20.2",
-  "version_code": 2002,
-  "published_at": "2026-12-06T22:27:39Z",
-  "notes": "release: v0.20.2 — Téléphone : guide WuOS — Nyx navigateur par défaut et mots de passe vers WuOS en un toucher\n\nFaçonné par Cybwu",
+  "version": "v0.20.3",
+  "version_code": 2003,
+  "published_at": "2026-12-07T12:53:21Z",
+  "notes": "release: v0.20.3 — Téléphone : « Regarder ensemble dans WuCiné » (famille WuOS)\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.20.2/Nyx.apk",
-    "sha256": "e799b71aed3eb89bbf8d5b6fc5539aa4e7c0f519d3ab53cbedf51dc89fd6c7c2",
-    "size": 38122240
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.20.3/Nyx.apk",
+    "sha256": "d36690b6092390b603db2c137668b92f115afebb82900d5968d403424b979b8a",
+    "size": 38110088
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.20.2/Nyx.exe",
-    "sha256": "eb22a2f0fdb78affc89de17c08ec49023865546b7c40112d4879711d75968f7a",
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.20.3/Nyx.exe",
+    "sha256": "cff9dea1f0c49698026d5d622aad11befb4ce0a5c5cc031a1934d0c3b4031481",
     "size": 21936640
   }
 }
