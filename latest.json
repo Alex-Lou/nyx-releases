@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.20.3",
-  "version_code": 2003,
-  "published_at": "2026-12-07T12:53:21Z",
-  "notes": "release: v0.20.3 — Téléphone : « Regarder ensemble dans WuCiné » (famille WuOS)\n\nFaçonné par Cybwu",
+  "version": "v0.20.4",
+  "version_code": 2004,
+  "published_at": "2026-12-07T14:10:03Z",
+  "notes": "release: v0.20.4 — Téléphone : fichiers téléchargés ouverts dans Fold-Up (famille WuOS)\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.20.3/Nyx.apk",
-    "sha256": "d36690b6092390b603db2c137668b92f115afebb82900d5968d403424b979b8a",
-    "size": 38110088
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.20.4/Nyx.apk",
+    "sha256": "389b4074eeed5553d26922228c602951d95e854836e419c927662b3138736ebf",
+    "size": 38110112
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.20.3/Nyx.exe",
-    "sha256": "cff9dea1f0c49698026d5d622aad11befb4ce0a5c5cc031a1934d0c3b4031481",
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.20.4/Nyx.exe",
+    "sha256": "faa31549e1d57a81daf398b23648dfc66dc86eb20ffc642d6abe55d61f9aebe9",
     "size": 21936640
   }
 }
