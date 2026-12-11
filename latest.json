@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.20.4",
-  "version_code": 2004,
-  "published_at": "2026-12-07T14:10:03Z",
-  "notes": "release: v0.20.4 — Téléphone : fichiers téléchargés ouverts dans Fold-Up (famille WuOS)\n\nFaçonné par Cybwu",
+  "version": "v0.20.5",
+  "version_code": 2005,
+  "published_at": "2026-12-11T10:56:52Z",
+  "notes": "release: v0.20.5 — Téléphone : un .torrent téléchargé s'ouvre dans le client torrent (WuTorrent)\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.20.4/Nyx.apk",
-    "sha256": "389b4074eeed5553d26922228c602951d95e854836e419c927662b3138736ebf",
-    "size": 38110112
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.20.5/Nyx.apk",
+    "sha256": "885f733d6d2ed123c768fe6324cb0d3e9cc9eadec6446bff11d7360b47801c14",
+    "size": 38130512
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.20.4/Nyx.exe",
-    "sha256": "faa31549e1d57a81daf398b23648dfc66dc86eb20ffc642d6abe55d61f9aebe9",
-    "size": 21936640
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.20.5/Nyx.exe",
+    "sha256": "fee5147e0706e073bee6aec21a66273f9c914c5035152507bbc27847c964963d",
+    "size": 21938176
   }
 }
