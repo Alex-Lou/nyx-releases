@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.20.5",
-  "version_code": 2005,
-  "published_at": "2026-12-11T10:56:52Z",
-  "notes": "release: v0.20.5 — Téléphone : un .torrent téléchargé s'ouvre dans le client torrent (WuTorrent)\n\nFaçonné par Cybwu",
+  "version": "v0.21.0",
+  "version_code": 2100,
+  "published_at": "2026-12-12T23:15:58Z",
+  "notes": "release: v0.21.0 — Nouvel onglet : ambiance « Récif lumineux » (poissons en particules, populations au choix, réactions à la recherche)\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.20.5/Nyx.apk",
-    "sha256": "885f733d6d2ed123c768fe6324cb0d3e9cc9eadec6446bff11d7360b47801c14",
-    "size": 38130512
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.21.0/Nyx.apk",
+    "sha256": "ffce1ef85bed6ebed383d6d50f9483c4ec766833d9d069f9f3d9527a083acd3d",
+    "size": 38160182
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.20.5/Nyx.exe",
-    "sha256": "fee5147e0706e073bee6aec21a66273f9c914c5035152507bbc27847c964963d",
-    "size": 21938176
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.21.0/Nyx.exe",
+    "sha256": "92c8a247348b61c952a4195d7fc13dc6e35b1d7969f48b3e67080bdfadc235d3",
+    "size": 22050304
   }
 }
