@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.21.2",
-  "version_code": 2102,
-  "published_at": "2026-12-24T10:51:13Z",
-  "notes": "release: v0.21.2 — Téléphone : onglet ouvert par un lien affiché tout de suite, défilement sans à-coups\n\nFaçonné par Cybwu",
+  "version": "v0.22.0",
+  "version_code": 2200,
+  "published_at": "2026-12-24T13:03:55Z",
+  "notes": "release: v0.22.0 — Extension NyxGuard pour Chrome, Edge, Brave et Firefox\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.21.2/Nyx.apk",
-    "sha256": "20804ffd2c57451e40b428868031bdb58f41dc8a40efb7aed77b5a861a492a0f",
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.22.0/Nyx.apk",
+    "sha256": "f0d6cb062a7e0b698ba68bf21d41a1e2a9ac18e4873d7a61f7df5545b50bf766",
     "size": 38271026
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.21.2/Nyx.exe",
-    "sha256": "046f352bff375f1b16b074c0d1437aa3b36af1dbe7b068a465fa07203ad0daae",
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.22.0/Nyx.exe",
+    "sha256": "85a6593e0562619ed0c7c27a7fee456cd03d869d0b814d31f13433b665ddb9ef",
     "size": 22042112
   }
 }
