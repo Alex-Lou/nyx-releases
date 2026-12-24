@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.21.1",
-  "version_code": 2101,
-  "published_at": "2026-12-22T10:23:29Z",
-  "notes": "release: v0.21.1 — Téléphone : le retour ramène à l'appli d'où vient le lien (MemoCat, MemoChat…)\n\nFaçonné par Cybwu",
+  "version": "v0.21.2",
+  "version_code": 2102,
+  "published_at": "2026-12-24T10:51:13Z",
+  "notes": "release: v0.21.2 — Téléphone : onglet ouvert par un lien affiché tout de suite, défilement sans à-coups\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.21.1/Nyx.apk",
-    "sha256": "de14227eaa5c83c79a3972319968332cdc81f0357572bade53d12799b768d477",
-    "size": 38246150
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.21.2/Nyx.apk",
+    "sha256": "20804ffd2c57451e40b428868031bdb58f41dc8a40efb7aed77b5a861a492a0f",
+    "size": 38271026
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.21.1/Nyx.exe",
-    "sha256": "bbb7357b88bad6ded717c3f7130c8cc559841c01717e460af320456408c60b8b",
-    "size": 22036480
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.21.2/Nyx.exe",
+    "sha256": "046f352bff375f1b16b074c0d1437aa3b36af1dbe7b068a465fa07203ad0daae",
+    "size": 22042112
   }
 }
