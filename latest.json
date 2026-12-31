@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.22.1",
-  "version_code": 2201,
-  "published_at": "2026-12-31T08:34:10Z",
-  "notes": "Extension NyxGuard : listes téléchargées par curl\n\nLe fetch intégré de Node plantait parfois toute la construction sur une\nassertion interne en fin de transfert (undici), impossible à intercepter.\ncurl : HTTPS seul, redirections HTTPS seules, taille bornée, 3 essais.\n\nFaçonné par Cybwu",
+  "version": "v0.23.0",
+  "version_code": 2300,
+  "published_at": "2026-12-31T11:55:43Z",
+  "notes": "release: v0.23.0 — Téléphone : Lecteur Nyx, les vidéos sans pub dans un lecteur propre\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.22.1/Nyx.apk",
-    "sha256": "bd67842f619f41e7630745e13a8b8a28ff34e979f7df498dd9db3e4ed60d4392",
-    "size": 38218650
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.23.0/Nyx.apk",
+    "sha256": "1a137454c9da3e910a31a299435dffd323242d6c59f9bf3d718d35a14c480a9c",
+    "size": 41400117
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.22.1/Nyx.exe",
-    "sha256": "bd53defbfae030c6ef8dc880639f46062ca5756341a6b821dfd4ba712caff6fb",
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.23.0/Nyx.exe",
+    "sha256": "0362dc7d10bab559b334d270ef421d452d42dfb7f3a10c204c79c3ae154d363f",
     "size": 21982208
   }
 }
