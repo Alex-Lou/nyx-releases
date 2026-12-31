@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.22.0",
-  "version_code": 2200,
-  "published_at": "2026-12-24T13:03:55Z",
-  "notes": "release: v0.22.0 — Extension NyxGuard pour Chrome, Edge, Brave et Firefox\n\nFaçonné par Cybwu",
+  "version": "v0.22.1",
+  "version_code": 2201,
+  "published_at": "2026-12-31T08:34:10Z",
+  "notes": "Extension NyxGuard : listes téléchargées par curl\n\nLe fetch intégré de Node plantait parfois toute la construction sur une\nassertion interne en fin de transfert (undici), impossible à intercepter.\ncurl : HTTPS seul, redirections HTTPS seules, taille bornée, 3 essais.\n\nFaçonné par Cybwu",
   "android": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.22.0/Nyx.apk",
-    "sha256": "f0d6cb062a7e0b698ba68bf21d41a1e2a9ac18e4873d7a61f7df5545b50bf766",
-    "size": 38271026
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.22.1/Nyx.apk",
+    "sha256": "bd67842f619f41e7630745e13a8b8a28ff34e979f7df498dd9db3e4ed60d4392",
+    "size": 38218650
   },
   "windows": {
-    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.22.0/Nyx.exe",
-    "sha256": "85a6593e0562619ed0c7c27a7fee456cd03d869d0b814d31f13433b665ddb9ef",
-    "size": 22042112
+    "url": "https://github.com/Alex-Lou/nyx-releases/releases/download/v0.22.1/Nyx.exe",
+    "sha256": "bd53defbfae030c6ef8dc880639f46062ca5756341a6b821dfd4ba712caff6fb",
+    "size": 21982208
   }
 }
